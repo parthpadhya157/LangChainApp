@@ -19,7 +19,7 @@ try:
     llm = ChatGoogleGenerativeAI(
         model="gemini-3-flash-preview",  # Added '-preview'
         # Use 'api_key' instead of 'google_api_key'
-        api_key=google_api_key
+        google_api_key=google_api_key
     )
     question = st.text_input("Ask a question: ")
     response = llm.invoke(question)
